@@ -1,0 +1,10 @@
+Item	                    Value
+Image size	                176 × 144 pixels
+ROM depth	                25 344 words
+ROM width	                8 bits (one colour component)
+Address width	            15 bits
+Bits per ROM	            202 752
+Per frame (R, G, B)	        608 256 bits ≈ 0.6 Mbit, 75 M10K blocks
+Task 3 (4 frames, 12 ROMs)  ≈ 2.43 Mbit, 300 of 397 M10K blocks
+ROM read latency	        1 clock (2 if the q output is registered)
+Image position	            hcount 0–175, vcount 0–143 (top-left, no scaling)
