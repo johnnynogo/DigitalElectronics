@@ -1,0 +1,8 @@
+C:/Users/s366527/Documents/DigitalElectronics/Lab2/pseudo_random_generator/simulation/questa/pseudo_random_generator.vo {1 {vlog -work work -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/pseudo_random_generator/simulation/questa/pseudo_random_generator.vo
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+-- Compiling module pseudo_random_generator
+
+Top level modules:
+	pseudo_random_generator
+
+} {} {}}

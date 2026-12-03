@@ -1,0 +1,18 @@
+C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/power_estim/tb_timer_power.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/power_estim/tb_timer_power.vhd
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_timer_power
+-- Compiling architecture sim of tb_timer_power
+-- Loading package vl_types
+-- Loading entity programmable_timer
+
+} {} {}} C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/simulation/questa/prorgammable_timer.vo {1 {vlog -work work -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/simulation/questa/prorgammable_timer.vo
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+-- Compiling module programmable_timer
+
+Top level modules:
+	programmable_timer
+
+} {} {}}

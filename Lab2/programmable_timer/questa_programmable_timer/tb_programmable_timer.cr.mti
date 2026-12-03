@@ -1,0 +1,68 @@
+C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/nbitsynchcnt.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/nbitsynchcnt.vhd
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity nbitsynchcnt
+-- Compiling architecture rtl of nbitsynchcnt
+
+} {} {}} C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/programmable_timer.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/programmable_timer.vhd
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity programmable_timer
+-- Compiling architecture rtl of programmable_timer
+-- Loading entity se_detector
+-- Loading entity nbitsynchcnt
+-- Loading entity ucmp
+-- Loading entity sr_flag
+-- Loading entity ssd
+
+} {} {}} C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/ucmp.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/ucmp.vhd
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity ucmp
+-- Compiling architecture rtl of ucmp
+
+} {} {}} C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/se_detector.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/se_detector.vhd
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity se_detector
+-- Compiling architecture rtl of se_detector
+
+} {} {}} C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/tb_programmable_timer.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/tb_programmable_timer.vhd
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_programmable_timer
+-- Compiling architecture sim of tb_programmable_timer
+-- Loading entity programmable_timer
+
+} {} {}} C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/ssd.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/ssd.vhd
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ssd
+-- Compiling architecture rtl of ssd
+
+} {} {}} C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/sr_flag.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none C:/Users/s366527/Documents/DigitalElectronics/Lab2/programmable_timer/sr_flag.vhd
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity sr_flag
+-- Compiling architecture rtl of sr_flag
+
+} {} {}}
