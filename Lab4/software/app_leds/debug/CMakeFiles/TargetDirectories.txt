@@ -1,0 +1,9 @@
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/CMakeFiles/app_leds.elf.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/CMakeFiles/create-objdump.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/CMakeFiles/niosv-stack-report.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/CMakeFiles/create-hex.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/CMakeFiles/edit_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/CMakeFiles/rebuild_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/bsp/CMakeFiles/hal2_bsp.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/bsp/CMakeFiles/edit_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_leds/debug/bsp/CMakeFiles/rebuild_cache.dir

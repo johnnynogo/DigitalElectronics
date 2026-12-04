@@ -1,0 +1,9 @@
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/CMakeFiles/app_counter.elf.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/CMakeFiles/create-objdump.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/CMakeFiles/niosv-stack-report.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/CMakeFiles/create-hex.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/CMakeFiles/edit_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/CMakeFiles/rebuild_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/bsp/CMakeFiles/hal2_bsp.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/bsp/CMakeFiles/edit_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_counter/debug/bsp/CMakeFiles/rebuild_cache.dir

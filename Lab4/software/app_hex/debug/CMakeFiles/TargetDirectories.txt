@@ -1,0 +1,9 @@
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/CMakeFiles/app_hex.elf.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/CMakeFiles/create-objdump.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/CMakeFiles/niosv-stack-report.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/CMakeFiles/create-hex.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/CMakeFiles/edit_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/CMakeFiles/rebuild_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/bsp/CMakeFiles/hal2_bsp.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/bsp/CMakeFiles/edit_cache.dir
+C:/Users/s366527/Documents/DigitalElectronics/Lab4/software/app_hex/debug/bsp/CMakeFiles/rebuild_cache.dir
