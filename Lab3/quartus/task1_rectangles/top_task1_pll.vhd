@@ -30,6 +30,7 @@ entity top_task1_pll is
 end entity top_task1_pll;
 
 architecture rtl of top_task1_pll is
+
     signal clock_25 : std_logic;
     signal rst_n    : std_logic;
     signal hcount   : unsigned(CNT_W-1 downto 0);
@@ -39,6 +40,17 @@ architecture rtl of top_task1_pll is
     signal vs_n     : std_logic;
     signal pll_rst  : std_logic;
     signal locked   : std_logic;
+
+    component mypll is
+        port (
+            refclk   : in  std_logic;
+            rst      : in  std_logic;
+            outclk_0 : out std_logic;
+            outclk_1 : out std_logic;
+            locked   : out std_logic
+        );
+    end component mypll;
+
 begin
     rst_n <= KEY(0) and locked;
     pll_rst <= not KEY(0);
@@ -82,7 +94,7 @@ begin
             b      => VGA_B
         );
 
-    u_mypll : entity work.mypll
+    u_mypll : mypll
         port map(
             refclk   => CLOCK_50,
             rst      => pll_rst, 

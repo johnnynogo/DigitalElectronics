@@ -34,6 +34,7 @@ entity top_task3 is
 end entity top_task3;
 
 architecture rtl of top_task3 is
+
     signal clock_25       : std_logic;
     signal rst_n          : std_logic;
     signal frame_sel      : unsigned (1 downto 0);
@@ -56,6 +57,18 @@ architecture rtl of top_task3 is
     signal g1, g2, g3, g4 : std_logic_vector(7 downto 0);
     signal b1, b2, b3, b4 : std_logic_vector(7 downto 0);
     signal addr           : std_logic_vector(ADDR_W-1 downto 0);
+
+    
+    component mypll is
+        port (
+            refclk   : in  std_logic;
+            rst      : in  std_logic;
+            outclk_0 : out std_logic;
+            outclk_1 : out std_logic;
+            locked   : out std_logic
+        );
+    end component mypll;
+
 begin
     rst_n <= KEY(0) and locked;
     pll_rst <= not KEY(0);
@@ -101,7 +114,7 @@ begin
             in_img_d => in_img_d
         );
 
-    u_mypll : entity work.mypll
+    u_mypll : mypll
         port map(
             refclk   => CLOCK_50,
             rst      => pll_rst, 
