@@ -16,7 +16,7 @@ static void timer_isr(void *context)
     IOWR_ALTERA_AVALON_TIMER_STATUS(TIMER_0_BASE, 0);
 
     /* send the current sample to both converters */
-    IOWR_ALTERA_AVALON_PIO_DATA(VALUE_BASE, sinus[idx]);
+    IOWR_ALTERA_AVALON_PIO_DATA(VALUE_BASE, samples[idx]);
 
     /* step through the table cyclically */
     idx++;

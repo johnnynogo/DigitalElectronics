@@ -19,12 +19,20 @@ tmp-clearbox/
 *.qarlog
 *.flock
 
-# Platform Designer generated
+# Platform Designer generated (any lab)
 .qsys_edit/
-Lab5/hw/lab_nios_processor/
+lab_nios_processor/
+nios_system/
 
-# Nios V build output
-sw/app/debug/
+# Nios V build output (any lab, any app)
+debug/
+*.hex
+*.objdump
+*.elf
+
+# RiscFree workspace metadata
+.metadata/
+RemoteSystemsTempFiles/
 
 # Questa generated
 work/
